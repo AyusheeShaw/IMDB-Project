@@ -20,7 +20,7 @@ useEffect(()=>{
   setWatchList( JSON.parse(movies) || [] );
 },[]);
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/IMDB-Project">
       <div className="bg-black">
         <NavBar />
       </div>
